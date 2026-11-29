@@ -12,6 +12,8 @@ maintenance_log.md
 # ---------------------------------------------------------------------------
 exploration/outputs/
 exploration/visualizations/
+analysis/outputs/
+analysis/visualizations/
 
 # ---------------------------------------------------------------------------
 # Python
