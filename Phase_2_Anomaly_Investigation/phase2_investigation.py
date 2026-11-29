@@ -1,8 +1,8 @@
 """Phase 2 investigation: evidence-backed candidate issues.
 
 This script is read-only with respect to the source pack. It writes candidate
-flags and evidence tables to ``analysis/outputs/`` and plots to
-``analysis/visualizations/``; both are ignored by Git.
+flags and evidence tables to ``Phase_2_Anomaly_Investigation/outputs/`` and plots to
+``Phase_2_Anomaly_Investigation/visualizations/``; both are ignored by Git.
 
 It does not write the final ``flags.csv``. That is Phase 3.
 """
@@ -34,7 +34,7 @@ from common import (  # noqa: E402
     resolve_pack,
 )
 
-ANALYSIS_DIR = ROOT / "analysis"
+ANALYSIS_DIR = ROOT / "Phase_2_Anomaly_Investigation"
 OUTPUT_DIR = ANALYSIS_DIR / "outputs"
 PLOT_DIR = ANALYSIS_DIR / "visualizations"
 

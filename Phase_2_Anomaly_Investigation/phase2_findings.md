@@ -17,7 +17,7 @@ The source pack remains read-only. Only checksum-valid NMEA sentences are used f
 
 ## 2. Candidate issues
 
-`analysis/outputs/candidates.csv` contains 14 rows: **4 `correct`, 9 `exclude`, 1 `keep`**.
+`Phase_2_Anomaly_Investigation/outputs/candidates.csv` contains 14 rows: **4 `correct`, 9 `exclude`, 1 `keep`**.
 
 | Station | Channel | Window (UTC) | Issue | Action | Confidence |
 |---|---|---|---|---|---|
@@ -151,10 +151,10 @@ No weather rows were excluded because of these failures. S02 has the highest fai
 ## 6. Reproduction and validation
 
 ```bash
-python analysis/phase2_investigation.py --pack .
+python Phase_2_Anomaly_Investigation/phase2_investigation.py --pack .
 ```
 
-Outputs are in `analysis/outputs/`; plots are in `analysis/visualizations/`; both are ignored by Git. The committed evidence is this document plus `analysis/README.md`.
+Outputs are in `Phase_2_Anomaly_Investigation/outputs/`; plots are in `Phase_2_Anomaly_Investigation/visualizations/`; both are ignored by Git. The committed evidence is this document plus `Phase_2_Anomaly_Investigation/README.md`.
 
 Validation checks performed:
 

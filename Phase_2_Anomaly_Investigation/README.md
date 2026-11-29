@@ -7,7 +7,7 @@ Read-only evidence layer between Phase 1 exploration and the Phase 3 checker.
 From the repository root:
 
 ```bash
-python analysis/phase2_investigation.py --pack .
+python Phase_2_Anomaly_Investigation/phase2_investigation.py --pack .
 ```
 
 ## Outputs

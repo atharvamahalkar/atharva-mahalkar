@@ -12,8 +12,8 @@ maintenance_log.md
 # ---------------------------------------------------------------------------
 Phase_1_Data_Exploration/outputs/
 Phase_1_Data_Exploration/visualizations/
-analysis/outputs/
-analysis/visualizations/
+Phase_2_Anomaly_Investigation/outputs/
+Phase_2_Anomaly_Investigation/visualizations/
 
 # ---------------------------------------------------------------------------
 # Python
