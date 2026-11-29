@@ -7,17 +7,17 @@ Read-only scripts that inventory and profile the weather pack. They do not class
 From the repository root:
 
 ```bash
-python exploration/run_all.py --pack .
+python Phase_1_Data_Exploration/run_all.py --pack .
 ```
 
 Or run one script at a time:
 
 ```bash
-python exploration/01_inventory.py --pack .
-python exploration/02_weather_profile.py --pack .
-python exploration/03_gps_profile.py --pack .
-python exploration/04_ghi_investigation.py --pack .
-python exploration/05_maintenance_index.py --pack .
+python Phase_1_Data_Exploration/01_inventory.py --pack .
+python Phase_1_Data_Exploration/02_weather_profile.py --pack .
+python Phase_1_Data_Exploration/03_gps_profile.py --pack .
+python Phase_1_Data_Exploration/04_ghi_investigation.py --pack .
+python Phase_1_Data_Exploration/05_maintenance_index.py --pack .
 ```
 
 `--pack` may point at another copy of the pack with the same layout.

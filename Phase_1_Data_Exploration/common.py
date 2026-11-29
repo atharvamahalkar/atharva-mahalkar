@@ -1,7 +1,7 @@
 """Shared read-only helpers for the Phase 1 exploration scripts.
 
 These helpers deliberately do not modify the source pack. Every script writes
-only to exploration/outputs or exploration/visualizations, both of which are
+only to Phase_1_Data_Exploration/outputs or Phase_1_Data_Exploration/visualizations, both of which are
 ignored by Git because they may contain private source data.
 """
 
@@ -18,8 +18,8 @@ import numpy as np
 import pandas as pd
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-OUTPUT_DIR = PROJECT_ROOT / "exploration" / "outputs"
-PLOT_DIR = PROJECT_ROOT / "exploration" / "visualizations"
+OUTPUT_DIR = PROJECT_ROOT / "Phase_1_Data_Exploration" / "outputs"
+PLOT_DIR = PROJECT_ROOT / "Phase_1_Data_Exploration" / "visualizations"
 
 WEATHER_COLUMNS = [
     "timestamp_utc",

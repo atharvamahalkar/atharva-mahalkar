@@ -10,8 +10,8 @@ maintenance_log.md
 # ---------------------------------------------------------------------------
 # Exploration artefacts that may contain private source data
 # ---------------------------------------------------------------------------
-exploration/outputs/
-exploration/visualizations/
+Phase_1_Data_Exploration/outputs/
+Phase_1_Data_Exploration/visualizations/
 analysis/outputs/
 analysis/visualizations/
 

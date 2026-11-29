@@ -1,7 +1,7 @@
 """Run every Phase 1 exploration script in order.
 
 Usage:
-    python exploration/run_all.py --pack .
+    python Phase_1_Data_Exploration/run_all.py --pack .
 """
 
 from __future__ import annotations

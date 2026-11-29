@@ -30,4 +30,4 @@ The table keeps the local date and adds the UTC offset used for comparison.
 
 These notes are useful corroboration, not automatic proof of cause. The strongest links are S05 humidity, S08 outage, S02 pressure, S06 clock, S07 wind and S04 rain. The two S03 routine visits and the S08 “website” note show why notes cannot be accepted at face value: they can miss faults or misattribute them.
 
-The keyword categories in `exploration/outputs/maintenance_index.csv` are only an indexing aid. For example, the 5 April S08 entry is categorised as “outage/communications” because of the word “website”, but the actual problem is duplicated rows in the CSV.
+The keyword categories in `Phase_1_Data_Exploration/outputs/maintenance_index.csv` are only an indexing aid. For example, the 5 April S08 entry is categorised as “outage/communications” because of the word “website”, but the actual problem is duplicated rows in the CSV.

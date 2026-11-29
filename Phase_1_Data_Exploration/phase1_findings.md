@@ -8,10 +8,10 @@ The aim of Phase 1 was to establish what the pack contains, how it behaves, and 
 
 The pack is read-only. The exploration scripts read `data/`, `gps/`, `stations.csv` and `maintenance_log.md`; they write only to:
 
-- `exploration/outputs/` — derived tables and JSON, ignored by Git;
-- `exploration/visualizations/` — plots, ignored by Git because they show raw station series.
+- `Phase_1_Data_Exploration/outputs/` — derived tables and JSON, ignored by Git;
+- `Phase_1_Data_Exploration/visualizations/` — plots, ignored by Git because they show raw station series.
 
-A SHA-256 manifest of all source files was written to `exploration/outputs/source_manifest.csv`. It is compared before and after the run to prove the source bytes did not change.
+A SHA-256 manifest of all source files was written to `Phase_1_Data_Exploration/outputs/source_manifest.csv`. It is compared before and after the run to prove the source bytes did not change.
 
 ## 2. What the pack contains
 
@@ -51,7 +51,7 @@ Key findings:
 
 `timestamp_utc` is the end of the interval and is written by the logger clock. `rain_mm` is an interval total from a 0.2 mm tipping bucket: every non-zero value is a multiple of 0.2. `pressure_hpa` is station pressure, not sea-level pressure. `wind_dir_deg` is circular.
 
-Descriptive ranges (full tables in `exploration/outputs/weather_summary.csv`):
+Descriptive ranges (full tables in `Phase_1_Data_Exploration/outputs/weather_summary.csv`):
 
 | Channel | Network range | Behaviour worth investigating |
 |---|---|---|
@@ -82,7 +82,7 @@ Clock behaviour:
 
 The notebook uses local Mountain time: UTC−7 before 9 March, UTC−6 afterwards. The data confirm this through the timing of the S02 pressure step, S06 clock change, S08 outage and S04 rain spike.
 
-The full index is in `exploration/maintenance_index.md`. The strongest links are:
+The full index is in `Phase_1_Data_Exploration/maintenance_index.md`. The strongest links are:
 
 - **S05 humidity:** the note about “humidity says 100 all week” matches 451 records above 100 % from 7 March 12:10 to 11 March 00:00 UTC.
 - **S08 outage:** the note matches the 16–18 March gap.
@@ -152,10 +152,10 @@ These are investigation leads, not final flags. Actions are provisional.
 ## 10. Reproduction
 
 ```bash
-python exploration/run_all.py --pack .
+python Phase_1_Data_Exploration/run_all.py --pack .
 ```
 
-Outputs are written to `exploration/outputs/` and `exploration/visualizations/`. Both directories are ignored because they may contain private source data. The committed exploration documents contain only derived summaries.
+Outputs are written to `Phase_1_Data_Exploration/outputs/` and `Phase_1_Data_Exploration/visualizations/`. Both directories are ignored because they may contain private source data. The committed exploration documents contain only derived summaries.
 
 ## 11. Phase 1 exit check
 
