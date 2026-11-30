@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spring 2025 Network Health &amp; Technician Recommendation</title>
+<style>
+  :root {
+    --ink: #1e292e;
+    --muted: #5f6b70;
+    --paper: #fbfaf6;
+    --line: #d8d2c5;
+    --line-strong: #b9b1a1;
+    --green: #2f6b4f;
+    --green-soft: #e4efe7;
+    --amber: #9a641c;
+    --amber-soft: #f6ead7;
+    --red: #963f3f;
+    --red-soft: #f5e3e1;
+    --blue: #3f5e7a;
+    --blue-soft: #e5ebf1;
+    --shadow: 0 8px 30px rgba(30, 41, 46, .13);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: #e9e6df;
+    color: var(--ink);
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 8.4pt;
+    line-height: 1.3;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 8mm auto;
+    padding: 10mm 11mm 8mm;
+    background: var(--paper);
+    box-shadow: var(--shadow);
+    position: relative;
+    overflow: hidden;
+  }
+  .page::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4.5mm;
+    background: linear-gradient(90deg, var(--green) 0 32%, var(--amber) 32% 56%, var(--red) 56% 72%, var(--blue) 72% 100%);
+  }
+  .eyebrow {
+    font-size: 7pt;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 700;
+  }
+  h1 {
+    margin: 1.5mm 0 1mm;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20pt;
+    line-height: 1.05;
+    letter-spacing: -.015em;
+    color: #182329;
+  }
+  .subtitle {
+    color: var(--muted);
+    font-size: 8.2pt;
+    margin: 0 0 3mm;
+  }
+  .subtitle strong { color: var(--ink); font-weight: 600; }
+  .topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 8mm;
+    border-bottom: 1px solid var(--line-strong);
+    padding-bottom: 2.6mm;
+    margin-bottom: 3mm;
+  }
+  .topline .meta {
+    text-align: right;
+    font-size: 7.2pt;
+    color: var(--muted);
+    line-height: 1.35;
+    white-space: nowrap;
+  }
+  .topline .meta b { color: var(--ink); font-weight: 600; }
+  .answers {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 3mm;
+    margin-bottom: 3.5mm;
+  }
+  .answer {
+    border: 1px solid var(--line);
+    background: #fffdf8;
+    padding: 2.7mm 3mm 2.8mm;
+    position: relative;
+  }
+  .answer::before {
+    content: "";
+    position: absolute;
+    left: -1px; top: -1px; bottom: -1px;
+    width: 2.6mm;
+    background: var(--green);
+  }
+  .answer.visit::before { background: var(--amber); }
+  .answer .label {
+    font-size: 6.6pt;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 700;
+    margin-bottom: 1mm;
+    padding-left: 2.2mm;
+  }
+  .answer .headline {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 12.2pt;
+    line-height: 1.1;
+    margin: 0 0 1.2mm;
+    padding-left: 2.2mm;
+  }
+  .answer p { margin: 0; padding-left: 2.2mm; font-size: 7.9pt; color: #334046; }
+  .answer p b { color: var(--ink); }
+  .main {
+    display: grid;
+    grid-template-columns: 1.58fr 1fr;
+    gap: 5mm;
+    align-items: start;
+  }
+  .section-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 10.8pt;
+    line-height: 1.1;
+    margin: 0 0 1.8mm;
+    color: #182329;
+  }
+  .section-kicker {
+    font-size: 6.4pt;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 700;
+    margin: 0 0 .9mm;
+  }
+  .matrix {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    table-layout: fixed;
+    font-size: 7.2pt;
+    margin-top: 1mm;
+  }
+  .matrix th {
+    font-size: 6.2pt;
+    line-height: 1.12;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    color: var(--muted);
+    font-weight: 700;
+    text-align: center;
+    padding: 0 1mm 1.4mm;
+    border-bottom: 1px solid var(--line-strong);
+    vertical-align: bottom;
+  }
+  .matrix th:first-child { text-align: left; width: 30%; }
+  .matrix td {
+    padding: 1.25mm 1mm;
+    border-bottom: 1px solid var(--line);
+    text-align: center;
+    vertical-align: middle;
+  }
+  .matrix td:first-child {
+    text-align: left;
+    font-weight: 600;
+    font-size: 7.4pt;
+    color: #27343a;
+  }
+  .station-id {
+    display: inline-block;
+    min-width: 8.5mm;
+    font-weight: 800;
+    color: var(--ink);
+  }
+  .cell {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 4.6mm;
+    height: 4.6mm;
+    border-radius: 50%;
+    font-size: 6.8pt;
+    font-weight: 800;
+    line-height: 1;
+  }
+  .use { background: var(--green-soft); color: var(--green); border: 1px solid #b9d4c2; }
+  .correct { background: var(--amber-soft); color: var(--amber); border: 1px solid #e4c89c; }
+  .partial { background: var(--red-soft); color: var(--red); border: 1px solid #e4bcb8; }
+  .keep { background: var(--blue-soft); color: var(--blue); border: 1px solid #b9c9d7; }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5mm 3mm;
+    margin: 1.7mm 0 2.5mm;
+    font-size: 6.7pt;
+    color: var(--muted);
+  }
+  .legend span { display: inline-flex; align-items: center; gap: 1.1mm; }
+  .legend .cell { width: 3.6mm; height: 3.6mm; font-size: 5.8pt; }
+  .coverage {
+    background: #f4f1e9;
+    border-left: 2.5mm solid var(--ink);
+    padding: 2.2mm 3mm;
+    margin: 2.2mm 0 2.5mm;
+    font-size: 7.4pt;
+  }
+  .coverage b { color: var(--ink); }
+  .coverage .big {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 9.4pt;
+    margin-bottom: .8mm;
+  }
+  .actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.3mm;
+    margin-top: 1.3mm;
+  }
+  .action-row {
+    display: grid;
+    grid-template-columns: 15mm 1fr;
+    gap: 2mm;
+    align-items: start;
+    font-size: 7.2pt;
+    padding: 1.2mm 0;
+    border-bottom: 1px dotted var(--line);
+  }
+  .action-row:last-child { border-bottom: 0; }
+  .tag {
+    display: inline-block;
+    text-align: center;
+    font-size: 6.1pt;
+    font-weight: 800;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    padding: .8mm 1mm;
+    border-radius: 1mm;
+  }
+  .tag.correct { background: var(--amber-soft); color: var(--amber); border: 1px solid #e4c89c; }
+  .tag.exclude { background: var(--red-soft); color: var(--red); border: 1px solid #e4bcb8; }
+  .tag.keep { background: var(--blue-soft); color: var(--blue); border: 1px solid #b9c9d7; }
+  .action-row p { margin: 0; color: #3d494e; }
+  .action-row p b { color: var(--ink); }
+  .recommendation {
+    border: 1px solid var(--line-strong);
+    background: #fffdf8;
+    padding: 3mm 3.2mm;
+    position: relative;
+    margin-bottom: 2.8mm;
+  }
+  .recommendation::before {
+    content: "";
+    position: absolute;
+    left: -1px; top: -1px; bottom: -1px;
+    width: 2.8mm;
+    background: var(--amber);
+  }
+  .recommendation .kicker {
+    font-size: 6.3pt;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--amber);
+    font-weight: 800;
+    margin-bottom: .8mm;
+    padding-left: 1.6mm;
+  }
+  .recommendation h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14pt;
+    line-height: 1.05;
+    margin: 0 0 .6mm;
+    padding-left: 1.6mm;
+  }
+  .recommendation .place {
+    font-size: 8.1pt;
+    font-weight: 600;
+    color: var(--muted);
+    margin: 0 0 1.6mm;
+    padding-left: 1.6mm;
+  }
+  .recommendation p {
+    margin: 0 0 2mm;
+    padding-left: 1.6mm;
+    font-size: 7.6pt;
+    color: #39464b;
+  }
+  .recommendation p:last-child { margin-bottom: 0; }
+  .check-first {
+    background: #f6f0e2;
+    padding: 1.8mm 2mm;
+    margin: 1mm 0 2mm 1.6mm;
+    font-size: 7.3pt;
+    border-left: 1.5mm solid var(--amber);
+  }
+  .check-first b { color: var(--ink); }
+  .test-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5mm;
+    margin-left: 1.6mm;
+    font-size: 6.8pt;
+  }
+  .test-box div {
+    padding: 1.6mm;
+    border: 1px solid var(--line);
+    background: #fbfaf6;
+  }
+  .test-box b { display: block; font-size: 6.5pt; text-transform: uppercase; letter-spacing: .08em; margin-bottom: .5mm; }
+  .test-box .yes { border-top: 1.5mm solid var(--green); }
+  .test-box .no { border-top: 1.5mm solid var(--red); }
+  .second {
+    border: 1px solid var(--line);
+    padding: 2.3mm 2.8mm;
+    font-size: 7.1pt;
+    color: #455156;
+    background: #f7f4ec;
+  }
+  .second b { color: var(--ink); }
+  .timeline {
+    margin-top: 3.5mm;
+    border-top: 1px solid var(--line-strong);
+    padding-top: 2.4mm;
+  }
+  .timeline h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 10pt;
+    margin: 0 0 1.8mm;
+  }
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.4mm;
+  }
+  .step {
+    background: #fffdf8;
+    border: 1px solid var(--line);
+    padding: 1.7mm 1.8mm;
+    min-height: 18mm;
+  }
+  .step .time {
+    font-size: 6.1pt;
+    font-weight: 800;
+    letter-spacing: .06em;
+    color: var(--amber);
+    text-transform: uppercase;
+    margin-bottom: .6mm;
+  }
+  .step p { margin: 0; font-size: 6.9pt; color: #3f4b50; }
+  .footer {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 4mm;
+    margin-top: 3mm;
+    padding-top: 2mm;
+    border-top: 1px solid var(--line);
+    font-size: 6.5pt;
+    color: var(--muted);
+    line-height: 1.35;
+  }
+  .footer b { color: var(--ink); }
+  .footer .right { text-align: right; }
+  .footnote {
+    margin-top: 1.6mm;
+    font-size: 6.2pt;
+    color: var(--muted);
+  }
+  @media print {
+    body { background: #fff; }
+    .page { margin: 0; box-shadow: none; width: 210mm; min-height: 297mm; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="eyebrow">Aeron Systems · Community Weather Network</div>
+  <div class="topline">
+    <div>
+      <h1>Spring 2025 network health<br>&amp; technician recommendation</h1>
+      <p class="subtitle"><strong>Data window:</strong> 1 March – 11 April 2025 (UTC) · <strong>Eight stations</strong> · 6,048 expected 10-minute readings per channel</p>
+    </div>
+    <div class="meta">
+      <b>Prepared for</b><br>
+      the network coordinator<br>
+      <b>Evidence base</b><br>
+      flags.csv · 14 validated issues
+    </div>
+  </div>
+
+  <div class="answers">
+    <div class="answer">
+      <div class="label">Question A · Spring climate summary</div>
+      <div class="headline">Use most channels, with four corrections and five exclusion windows.</div>
+      <p>No station is rejected as a whole. Apply the marked corrections before summarising, exclude only the affected periods, and keep S01 sunlight with a calibration caveat.</p>
+    </div>
+    <div class="answer visit">
+      <div class="label">Question B · One technician visit</div>
+      <div class="headline">Send the technician to S02 — North Mesa School.</div>
+      <p>Calibrate or verify the replacement pressure board. Half the pressure series depends on an unconfirmed 6.8 hPa correction.</p>
+    </div>
+  </div>
+
+  <div class="main">
+    <section>
+      <div class="section-kicker">Question A · Usability by station and channel</div>
+      <h2 class="section-title">What can go into the spring summary?</h2>
+
+      <table class="matrix" aria-label="Station and channel usability matrix">
+        <thead>
+          <tr>
+            <th>Station</th>
+            <th>Temp</th>
+            <th>Humidity</th>
+            <th>Pressure</th>
+            <th>Wind speed</th>
+            <th>Wind dir.</th>
+            <th>Rain</th>
+            <th>GHI</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="station-id">S01</span> Saddle Ridge</td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell keep" title="Retained after review; calibration unverified">K</span></td></tr>
+          <tr><td><span class="station-id">S02</span> North Mesa</td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell correct" title="Usable after documented correction">C</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td></tr>
+          <tr><td><span class="station-id">S03</span> Valley Library</td><td><span class="cell partial" title="Partially usable; affected period excluded">P</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td></tr>
+          <tr><td><span class="station-id">S04</span> Foothills</td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell partial" title="Partially usable; three records excluded">P</span></td><td><span class="cell use" title="Usable as recorded">●</span></td></tr>
+          <tr><td><span class="station-id">S05</span> Eastside</td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell partial" title="Partially usable; affected period excluded">P</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td></tr>
+          <tr><td><span class="station-id">S06</span> South Hills</td><td><span class="cell correct" title="Usable after timestamp correction">C</span></td><td><span class="cell correct" title="Usable after timestamp correction">C</span></td><td><span class="cell correct" title="Usable after timestamp correction">C</span></td><td><span class="cell correct" title="Usable after timestamp correction">C</span></td><td><span class="cell correct" title="Usable after timestamp correction">C</span></td><td><span class="cell correct" title="Usable after timestamp correction">C</span></td><td><span class="cell correct" title="Usable after timestamp correction">C</span></td></tr>
+          <tr><td><span class="station-id">S07</span> Riverbend</td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell partial" title="Partially usable; affected period excluded">P</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td><td><span class="cell use" title="Usable as recorded">●</span></td></tr>
+          <tr><td><span class="station-id">S08</span> Plains Grange</td><td><span class="cell partial" title="Partially usable; gap and duplicate handling">P</span></td><td><span class="cell partial" title="Partially usable; gap and duplicate handling">P</span></td><td><span class="cell partial" title="Partially usable; gap and duplicate handling">P</span></td><td><span class="cell partial" title="Partially usable; gap and duplicate handling">P</span></td><td><span class="cell partial" title="Partially usable; gap and duplicate handling">P</span></td><td><span class="cell partial" title="Partially usable; gap and duplicate handling">P</span></td><td><span class="cell partial" title="Partially usable; gap and duplicate handling">P</span></td></tr>
+        </tbody>
+      </table>
+
+      <div class="legend">
+        <span><span class="cell use">●</span> usable as recorded</span>
+        <span><span class="cell correct">C</span> usable after correction</span>
+        <span><span class="cell partial">P</span> partially usable</span>
+        <span><span class="cell keep">K</span> retained, calibration unverified</span>
+      </div>
+
+      <div class="coverage">
+        <div class="big">Coverage after the stated corrections and exclusions</div>
+        <b>S03 temperature 92.0%</b> · <b>S05 humidity 91.7%</b> · <b>S07 wind speed 61.1%</b> · <b>S08 all channels 96.5%</b>. S02 pressure and S06 timestamps are 100% after correction; all other cells are complete.
+        <div class="footnote">S05 humidity: 451 readings above 100%; the conservative exclusion covers the full 504-record sensor episode. S06 “C” is a timestamp-only correction; values are unchanged.</div>
+      </div>
+
+      <div class="actions">
+        <div class="action-row">
+          <span class="tag correct">Correct</span>
+          <p><b>S02 pressure:</b> subtract 6.8 hPa from 21 Mar 17:20 onward. <b>S06 timestamps:</b> add 6 h from 24 Mar 10:10 onward. <b>S05 latitude:</b> replace with the GPS median. <b>S08 duplicates:</b> retain the first copy and drop 144 exact repeats.</p>
+        </div>
+        <div class="action-row">
+          <span class="tag exclude">Exclude</span>
+          <p><b>S03 temperature:</b> four sentinels + the 80.2 h flatline. <b>S04 rain:</b> three false tips on 2 Apr. <b>S05 humidity:</b> the 7–11 Mar episode. <b>S07 wind speed:</b> after 26 Mar. <b>S08:</b> the 16–18 Mar gap.</p>
+        </div>
+        <div class="action-row">
+          <span class="tag keep">Keep</span>
+          <p><b>S01 sunlight:</b> all records retained. The high-elevation signal is plausible, but the sensor has not been independently calibrated.</p>
+        </div>
+      </div>
+    </section>
+
+    <aside>
+      <div class="recommendation">
+        <div class="kicker">Visit next week · first choice</div>
+        <h2>S02 · North Mesa School</h2>
+        <div class="place">Pressure board calibration</div>
+        <p>The pressure board was replaced on 21 March and never calibrated. <b>3,064 pressure records — half the pressure series — depend on a 6.8 hPa correction that no independent instrument has checked.</b></p>
+        <div class="check-first"><b>Check first:</b> board part/serial number, then compare station pressure with a calibrated reference barometer at the same height for 10–15 minutes.</div>
+        <div class="test-box">
+          <div class="yes"><b>Confirms</b>Stable ~6.8 hPa difference across the comparison.</div>
+          <div class="no"><b>Refutes</b>Near-zero or unstable difference; do not force the correction.</div>
+        </div>
+      </div>
+
+      <div class="second">
+        <b>Second choice: S07 Riverbend Farm.</b> Wind speed is 38.9% excluded after a different-brand anemometer was fitted. The cause is known, but the spring wind data are already lost and a compatible part may not be available. If future wind coverage is the priority, S07 is the defensible alternative.
+      </div>
+    </aside>
+  </div>
+
+  <section class="timeline">
+    <h3>The one-hour visit</h3>
+    <div class="steps">
+      <div class="step"><div class="time">0–10 min</div><p>Locate and photograph the pressure board. Record part/serial and enclosure condition.</p></div>
+      <div class="step"><div class="time">10–25 min</div><p>Compare station pressure with a calibrated reference at the same height for 10–15 minutes.</p></div>
+      <div class="step"><div class="time">25–35 min</div><p>Inspect board seating, tubing, connector, desiccant and enclosure for damage or moisture.</p></div>
+      <div class="step"><div class="time">35–45 min</div><p>Calibrate or record the offset. If unstable, stop and mark the board for replacement.</p></div>
+      <div class="step"><div class="time">45–60 min</div><p>Check logger time, battery and GPS; download data; leave a follow-up note.</p></div>
+    </div>
+  </section>
+
+  <div class="footer">
+    <div>
+      <b>How to read this:</b> corrections are instructions, not edits to the source files. The checker never changes raw observations. Heuristic checks are not calibration certificates.
+      <div class="footnote">Remaining uncertainty: S02 pressure residual about ±2.5 hPa; S01 sunlight calibration unverified; S08 gap cause unproven; S03 temperature cause unknown.</div>
+    </div>
+    <div class="right">
+      <b>Evidence:</b> 14 validated issues — 4 corrections, 9 exclusions, 1 keep. Full workings in <b>Phase_4_Network_Assessment/</b> and <b>flags.csv</b>.
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

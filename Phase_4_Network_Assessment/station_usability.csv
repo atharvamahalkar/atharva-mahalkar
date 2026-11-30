@@ -1,0 +1,65 @@
+station_id,channel,total_expected_records,usable_records,excluded_records,corrected_records,coverage_pct,status,evidence,limitations
+S01,temp_c,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S01,rh_pct,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S01,pressure_hpa,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S01,wind_kmh,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S01,wind_dir_deg,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S01,rain_mm,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S01,ghi_wm2,6048,6048,0,0,100.0,usable_keep_unverified,Retained after review: high irradiance retained as plausible site signal.,Retention is not an independent calibration certificate.
+S01,metadata,1,1,0,0,100.0,usable,No validated metadata issue.,Metadata was checked against GPS where available.
+S02,temp_c,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S02,rh_pct,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S02,pressure_hpa,6048,6048,0,3064,100.0,usable_after_correction,"Apply a constant correction of 6.8 hPa from 2025-03-21 17:20; 3,064 records are corrected downstream and the source is untouched.",Residual uncertainty is about +/-2.5 hPa and one late-period day is lower; independent calibration is still required.
+S02,wind_kmh,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S02,wind_dir_deg,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S02,rain_mm,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S02,ghi_wm2,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S02,metadata,1,1,0,0,100.0,usable,No validated metadata issue.,Metadata was checked against GPS where available.
+S03,temp_c,6048,5563,485,0,91.98,partially_usable,4 records excluded for impossible temperature sentinel. 481 records excluded for stuck temperature sensor.,The physical cause of the sentinels/flatline is unknown; remaining temperatures are usable.
+S03,rh_pct,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S03,pressure_hpa,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S03,wind_kmh,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S03,wind_dir_deg,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S03,rain_mm,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S03,ghi_wm2,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S03,metadata,1,1,0,0,100.0,usable,No validated metadata issue.,Metadata was checked against GPS where available.
+S04,temp_c,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S04,rh_pct,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S04,pressure_hpa,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S04,wind_kmh,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S04,wind_dir_deg,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S04,rain_mm,6048,6045,3,0,99.95,partially_usable,3 records excluded for false rainfall from blocked gauge.,"A local downpour is not physically impossible, but the network contrast and cleaning timing support a debris release."
+S04,ghi_wm2,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S04,metadata,1,1,0,0,100.0,usable,No validated metadata issue.,Metadata was checked against GPS where available.
+S05,temp_c,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S05,rh_pct,6048,5544,504,0,91.67,partially_usable,451 values exceed 100%; the conservative 504-record sensor episode is excluded.,The episode includes readings at 99-100% that are not individually impossible but sit inside the faulty sensor window.
+S05,pressure_hpa,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S05,wind_kmh,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S05,wind_dir_deg,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S05,rain_mm,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S05,ghi_wm2,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S05,metadata,1,1,0,1,100.0,metadata_corrected,Station latitude corrected to the checksum-valid GPS median (39.75395); weather values unaffected.,Metadata correction only; weather measurements were not changed.
+S06,temp_c,6048,6048,0,2639,100.0,usable_after_timestamp_correction,"Timestamp correction: apply +6 h from 2025-03-24 10:10; 2,639 weather records are shifted; values are unchanged.",The clock cause is inferred from GPS and the reboot boundary; source data are not edited.
+S06,rh_pct,6048,6048,0,2639,100.0,usable_after_timestamp_correction,"Timestamp correction: apply +6 h from 2025-03-24 10:10; 2,639 weather records are shifted; values are unchanged.",The clock cause is inferred from GPS and the reboot boundary; source data are not edited.
+S06,pressure_hpa,6048,6048,0,2639,100.0,usable_after_timestamp_correction,"Timestamp correction: apply +6 h from 2025-03-24 10:10; 2,639 weather records are shifted; values are unchanged.",The clock cause is inferred from GPS and the reboot boundary; source data are not edited.
+S06,wind_kmh,6048,6048,0,2639,100.0,usable_after_timestamp_correction,"Timestamp correction: apply +6 h from 2025-03-24 10:10; 2,639 weather records are shifted; values are unchanged.",The clock cause is inferred from GPS and the reboot boundary; source data are not edited.
+S06,wind_dir_deg,6048,6048,0,2639,100.0,usable_after_timestamp_correction,"Timestamp correction: apply +6 h from 2025-03-24 10:10; 2,639 weather records are shifted; values are unchanged.",The clock cause is inferred from GPS and the reboot boundary; source data are not edited.
+S06,rain_mm,6048,6048,0,2639,100.0,usable_after_timestamp_correction,"Timestamp correction: apply +6 h from 2025-03-24 10:10; 2,639 weather records are shifted; values are unchanged.",The clock cause is inferred from GPS and the reboot boundary; source data are not edited.
+S06,ghi_wm2,6048,6048,0,2639,100.0,usable_after_timestamp_correction,"Timestamp correction: apply +6 h from 2025-03-24 10:10; 2,639 weather records are shifted; values are unchanged.",The clock cause is inferred from GPS and the reboot boundary; source data are not edited.
+S06,metadata,1,1,0,1,100.0,metadata_corrected,"Timestamp metadata corrected by +6 h from 2025-03-24 10:10; 2,639 weather records are shifted, values unchanged.",Clock correction is inferred from GPS; source data are not edited.
+S07,temp_c,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S07,rh_pct,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S07,pressure_hpa,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S07,wind_kmh,6048,3694,2354,0,61.08,partially_usable,"2,354 records excluded for wind speed biased low after sensor change.",Do not rescale; a compatible anemometer or calibration is required.
+S07,wind_dir_deg,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S07,rain_mm,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S07,ghi_wm2,6048,6048,0,0,100.0,usable,"No validated issue; 6,048 of 6,048 expected records are usable.",Heuristic checks only; this is not a calibration certificate.
+S07,metadata,1,1,0,0,100.0,usable,No validated metadata issue.,Metadata was checked against GPS where available.
+S08,temp_c,6048,5834,214,144,96.46,partially_usable,De-duplicate: 144 exact duplicate rows are removed; the first copy is retained. 214 expected 10-minute slots are absent and excluded; no observations exist.,The gap cause is not proven by the weather file alone. Duplicate removal is not an observation correction.
+S08,rh_pct,6048,5834,214,144,96.46,partially_usable,De-duplicate: 144 exact duplicate rows are removed; the first copy is retained. 214 expected 10-minute slots are absent and excluded; no observations exist.,The gap cause is not proven by the weather file alone. Duplicate removal is not an observation correction.
+S08,pressure_hpa,6048,5834,214,144,96.46,partially_usable,De-duplicate: 144 exact duplicate rows are removed; the first copy is retained. 214 expected 10-minute slots are absent and excluded; no observations exist.,The gap cause is not proven by the weather file alone. Duplicate removal is not an observation correction.
+S08,wind_kmh,6048,5834,214,144,96.46,partially_usable,De-duplicate: 144 exact duplicate rows are removed; the first copy is retained. 214 expected 10-minute slots are absent and excluded; no observations exist.,The gap cause is not proven by the weather file alone. Duplicate removal is not an observation correction.
+S08,wind_dir_deg,6048,5834,214,144,96.46,partially_usable,De-duplicate: 144 exact duplicate rows are removed; the first copy is retained. 214 expected 10-minute slots are absent and excluded; no observations exist.,The gap cause is not proven by the weather file alone. Duplicate removal is not an observation correction.
+S08,rain_mm,6048,5834,214,144,96.46,partially_usable,De-duplicate: 144 exact duplicate rows are removed; the first copy is retained. 214 expected 10-minute slots are absent and excluded; no observations exist.,The gap cause is not proven by the weather file alone. Duplicate removal is not an observation correction.
+S08,ghi_wm2,6048,5834,214,144,96.46,partially_usable,De-duplicate: 144 exact duplicate rows are removed; the first copy is retained. 214 expected 10-minute slots are absent and excluded; no observations exist.,The gap cause is not proven by the weather file alone. Duplicate removal is not an observation correction.
+S08,metadata,1,1,0,0,100.0,usable,No validated metadata issue.,Metadata was checked against GPS where available.
