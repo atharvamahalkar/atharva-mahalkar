@@ -1,0 +1,4 @@
+station_id,name,lat,lon,elevation_m,logger_interval_min
+S01,North Ridge,40.0,-105.0,1500,10
+S02,Valley School,40.1,-105.0,1500,10
+S03,South Meadow,40.2,-105.2,1500,10

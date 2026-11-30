@@ -7,6 +7,14 @@ stations.csv
 maintenance_log.md
 *.pdf
 
+# Synthetic test fixture is not private source data.
+!Phase_3_Quality_Checker/tests/fixtures/synthetic_pack/data/
+!Phase_3_Quality_Checker/tests/fixtures/synthetic_pack/data/*.csv
+!Phase_3_Quality_Checker/tests/fixtures/synthetic_pack/gps/
+!Phase_3_Quality_Checker/tests/fixtures/synthetic_pack/gps/*.nmea
+!Phase_3_Quality_Checker/tests/fixtures/synthetic_pack/stations.csv
+!Phase_3_Quality_Checker/tests/fixtures/synthetic_pack/maintenance_log.md
+
 # ---------------------------------------------------------------------------
 # Exploration artefacts that may contain private source data
 # ---------------------------------------------------------------------------
