@@ -5,7 +5,6 @@ data/
 gps/
 stations.csv
 maintenance_log.md
-*.pdf
 
 # Synthetic test fixture is not private source data.
 !Phase_3_Quality_Checker/tests/fixtures/synthetic_pack/data/

@@ -25,16 +25,16 @@ Result: **14 flags written**. The temporary output is byte-equivalent in content
 
 ### 2.2 Schema and content checks
 
-| Check | Result |
-|---|---|
-| Required columns | Exact: `station_id,channel,start_utc,end_utc,issue,action,note` |
-| Row count | 14 |
-| Actions | 4 `correct`, 9 `exclude`, 1 `keep` |
-| Timestamp format | All `YYYY-MM-DD HH:MM` |
-| Duplicate/redundant flags | None |
-| Phase 2 candidate rows represented | All 14 |
-| Unexpected flags | None |
-| Full equality with `flags.csv` | Yes |
+| Check                              | Result                                                            |
+| ---------------------------------- | ----------------------------------------------------------------- |
+| Required columns                   | Exact: `station_id,channel,start_utc,end_utc,issue,action,note` |
+| Row count                          | 14                                                                |
+| Actions                            | 4 `correct`, 9 `exclude`, 1 `keep`                          |
+| Timestamp format                   | All `YYYY-MM-DD HH:MM`                                          |
+| Duplicate/redundant flags          | None                                                              |
+| Phase 2 candidate rows represented | All 14                                                            |
+| Unexpected flags                   | None                                                              |
+| Full equality with `flags.csv`   | Yes                                                               |
 
 The Phase 3 tests were also run:
 
@@ -67,18 +67,18 @@ No Phase 3 code change was required. Three reporting nuances were recorded:
 
 ### 3.1 Coverage summary
 
-| Station | Channel | Usable | Excluded | Corrected | Coverage | Status |
-|---|---|---:|---:|---:|---:|---|
-| S01 | `ghi_wm2` | 6,048 | 0 | 0 | 100.00 % | usable, kept unusual signal |
-| S02 | `pressure_hpa` | 6,048 | 0 | 3,064 | 100.00 % | usable after −6.8 hPa correction |
-| S03 | `temp_c` | 5,563 | 485 | 0 | 91.98 % | partially usable |
-| S04 | `rain_mm` | 6,045 | 3 | 0 | 99.95 % | partially usable |
-| S05 | `rh_pct` | 5,544 | 504 | 0 | 91.67 % | partially usable |
-| S05 | metadata | 1 | 0 | 1 | 100.00 % | metadata corrected |
-| S06 | all channels | 6,048 | 0 | 2,639 | 100.00 % | usable after timestamp correction |
-| S07 | `wind_kmh` | 3,694 | 2,354 | 0 | 61.08 % | partially usable |
-| S08 | all channels | 5,834 | 214 | 144 | 96.46 % | partially usable |
-| Other station/channel combinations | — | 6,048 | 0 | 0 | 100.00 % | usable directly |
+| Station                            | Channel          | Usable | Excluded | Corrected | Coverage | Status                            |
+| ---------------------------------- | ---------------- | -----: | -------: | --------: | -------: | --------------------------------- |
+| S01                                | `ghi_wm2`      |  6,048 |        0 |         0 | 100.00 % | usable, kept unusual signal       |
+| S02                                | `pressure_hpa` |  6,048 |        0 |     3,064 | 100.00 % | usable after −6.8 hPa correction |
+| S03                                | `temp_c`       |  5,563 |      485 |         0 |  91.98 % | partially usable                  |
+| S04                                | `rain_mm`      |  6,045 |        3 |         0 |  99.95 % | partially usable                  |
+| S05                                | `rh_pct`       |  5,544 |      504 |         0 |  91.67 % | partially usable                  |
+| S05                                | metadata         |      1 |        0 |         1 | 100.00 % | metadata corrected                |
+| S06                                | all channels     |  6,048 |        0 |     2,639 | 100.00 % | usable after timestamp correction |
+| S07                                | `wind_kmh`     |  3,694 |    2,354 |         0 |  61.08 % | partially usable                  |
+| S08                                | all channels     |  5,834 |      214 |       144 |  96.46 % | partially usable                  |
+| Other station/channel combinations | —               |  6,048 |        0 |         0 | 100.00 % | usable directly                   |
 
 The full 64-row table is `Phase_4_Network_Assessment/station_usability.csv`: 56 weather-channel rows plus 8 metadata rows.
 
@@ -97,12 +97,12 @@ The full 64-row table is `Phase_4_Network_Assessment/station_usability.csv`: 56 
 
 ### 4.1 Ranking
 
-| Rank | Station | Main issue | Why |
-|---|---|---|---|
-| 1 | **S02 North Mesa School** | Uncalibrated pressure board | 3,064 pressure records (50.7 %) depend on an unconfirmed −6.8 hPa correction; a reference barometer can settle the least-certain call. |
-| 2 | S07 Riverbend Farm | Different-brand anemometer | 2,354 wind-speed records (38.9 %) excluded; known physical cause, but the spring wind data are already lost and a compatible part may not be available. |
-| 3 | S03 Valley Library | Temperature sentinels/flatline | 485 temperature records (8.0 %) excluded; cause unknown; a visit is diagnostic rather than a confirmed fix. |
-| 4 | S05 Eastside Rec Centre | Humidity episode | 504 humidity records (8.3 %) excluded; sensor may have recovered; metadata needs no visit. |
+| Rank | Station                         | Main issue                     | Why                                                                                                                                                     |
+| ---- | ------------------------------- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1    | **S02 North Mesa School** | Uncalibrated pressure board    | 3,064 pressure records (50.7 %) depend on an unconfirmed −6.8 hPa correction; a reference barometer can settle the least-certain call.                 |
+| 2    | S07 Riverbend Farm              | Different-brand anemometer     | 2,354 wind-speed records (38.9 %) excluded; known physical cause, but the spring wind data are already lost and a compatible part may not be available. |
+| 3    | S03 Valley Library              | Temperature sentinels/flatline | 485 temperature records (8.0 %) excluded; cause unknown; a visit is diagnostic rather than a confirmed fix.                                             |
+| 4    | S05 Eastside Rec Centre         | Humidity episode               | 504 humidity records (8.3 %) excluded; sensor may have recovered; metadata needs no visit.                                                              |
 
 S04 was already cleaned; S06 is a configuration issue; S08 is communications/CSV; S01 has no confirmed fault. None merits the one-hour visit ahead of S02.
 
@@ -152,20 +152,20 @@ PY
 
 ## 8. Phase 4 exit check
 
-- [x] Phase 3 checker executed against the supplied pack.
-- [x] `flags.csv` audited against Phase 2 findings.
-- [x] Discrepancies/nuances explained.
-- [x] All eight stations assessed.
-- [x] Channel-level usability established.
-- [x] Coverage calculations validated.
-- [x] Corrections and exclusions distinguished.
-- [x] Technician candidates compared.
-- [x] First-choice station justified.
-- [x] Second-choice station identified.
-- [x] One-hour visit plan prepared.
-- [x] `station_usability.csv` generated.
-- [x] `technician_prioritization.md` generated.
-- [x] `technician_visit_plan.md` generated.
-- [x] `report.html` created at repository root.
-- [x] No original data or private information committed.
-- [ ] User review and approval.
+- [X] Phase 3 checker executed against the supplied pack.
+- [X] `flags.csv` audited against Phase 2 findings.
+- [X] Discrepancies/nuances explained.
+- [X] All eight stations assessed.
+- [X] Channel-level usability established.
+- [X] Coverage calculations validated.
+- [X] Corrections and exclusions distinguished.
+- [X] Technician candidates compared.
+- [X] First-choice station justified.
+- [X] Second-choice station identified.
+- [X] One-hour visit plan prepared.
+- [X] `station_usability.csv` generated.
+- [X] `technician_prioritization.md` generated.
+- [X] `technician_visit_plan.md` generated.
+- [X] `report.html` created at repository root.
+- [X] No original data or private information committed.
+- [X] User review and approval.
