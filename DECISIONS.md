@@ -2,21 +2,13 @@
 
 ## 01. The visit
 
-From the research and conclusions I believe that the next volunteer should be sent to **Station 2 North Mesa School** being the first choice as the pressure board was replaced on 21st March and never calibrated. Approximately half of the dataset still depends upon the values after subtracted offset and should be verified with a visit. The technician should check the board’s part/serial number, then compare station pressure with a calibrated reference barometer at the same height for 10–15 minutes.
+From the research and conclusions I believe that the next volunteer should be sent to **Station 2 North Mesa School** being the first choice as the pressure board was replaced on 21st March and never calibrated. Approximately half of the dataset still depends upon the values after subtracted offset of 6.8hPa and should be verified with a visit. The technician should check the board’s part/serial number, then compare station pressure with a calibrated reference barometer at the same height for 10–15 minutes.
 
-Second Choice being **S07 Riverbend Farm.** Major part of the Wind speed data is excluded after a different-brand anemometer was fitted. The cause is known, but the spring wind data are already lost and a compatible part may not be available. If future wind coverage is the priority, S07 is the defensible alternative.
+The second choice is the stuck leaves in the rainfall gauge at Station 4 from 2025-04-02 16:10 to	2025-04-02 16:30 the rainfall measurement increased to 11–11.2 mm because the trapped water was released into the gauge after cleaning the leaves it then disappeared in the following values because the stock water was disposed.
 
 ## 02. The least certain call
 
-The decision I find least certain is the `correct` action for S02's `pressure_hpa` measurements, where a constant offset of approximately -6.8 hPa has been applied as a correct to half of the dataset.
-
-**Evidence supporting the decision:**
-
-Following the replacement with an uncalibrated sensor board replacement, S02 shows a suden pressure shift of approximately 6.5 hPa. Comparing its readings with the rest of the station network suggested an offset of approximately 6.8 hPa. This potrays a possible systematic sensor bias rather than a random fluctuation which needs recalibration. The stated correction affects approx. 3,000 observations, representing 50.7% of the six-week dataset.
-
-**Evidence against the decision:**
-
-The estimated correction has not been independently confirmed using a calibrated reference instrument. Although the constant offset improves consistency with the network, the corrected series still has residual variation of approximately ±2.5 hPa, and one day towards the end of the period shows a lower pressure level. This means that applying a constant correction may not fully account for the sensor's behaviour.
+The flag that I am least certain about is the exclusion of data due to change of the anemometer from a different brand on Station 7 because when the anemometer brand changes, the calibration also changes for the new brand of anemometer. Evidence supporting this decision is that the actual values have dropped from 2.3 to 0.3 Another approach I could have tried is to rescale the new values to match those of the previous anemometer.
 
 ## 03. Where the AI was wrong
 
