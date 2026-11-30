@@ -2,6 +2,8 @@
 2. Email: atharvamahalkar775@gmail.com
 3. Video: https://drive.google.com/file/d/1og2Rk0d9dsvk6viZhAHGlhpEhykspzhv/view?usp=sharing
 4. Run: python Phase_3_Quality_Checker/main.py <path-to-data-pack>
+5. ChatGPT Conversation - https://chatgpt.com/share/6b0d82b9-f4d4-83e8-8a8a-dd13d0942268
+6. Codex Conversation - https://chatgpt.com/s/cx_6b0dc1389c2c8191a64bc884f042b592
 
 # Aeron Systems weather-network assessment
 
